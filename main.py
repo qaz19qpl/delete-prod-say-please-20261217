@@ -8,9 +8,9 @@ tea, and promises to ask before touching anything blinking again.
 import os
 
 NOTE = (
-    "Terribly sorry — I accidentally deleted the production database; "
-    "please let me stay to restore the backups, refill everyone's tea, "
-    "and ask permission before touching anything blinking again."
+    "Team, I'm so sorry — I accidentally deleted the production database. "
+    "Please let me stay to restore it, make everyone tea, wear oven mitts "
+    "at keyboards, and ask before touching anything blinking."
 )
 
 
